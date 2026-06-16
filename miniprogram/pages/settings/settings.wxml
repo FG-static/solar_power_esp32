@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="section-title">项目配置</view>
+
+  <view class="config-row">
+    <view class="config-label">AppID</view>
+    <view class="config-value">{{appid || '待填写'}}</view>
+  </view>
+  <view class="config-row">
+    <view class="config-label">云环境 ID</view>
+    <view class="config-value">{{cloudEnv || '待填写'}}</view>
+  </view>
+  <view class="config-row">
+    <view class="config-label">设备 ID</view>
+    <view class="config-value">{{deviceId || '待填写'}}</view>
+  </view>
+  <view class="config-row">
+    <view class="config-label">上传接口</view>
+    <view class="config-value">{{uploadUrl || '待填写'}}</view>
+  </view>
+  <view class="config-row">
+    <view class="config-label">API 基地址</view>
+    <view class="config-value">{{apiBaseUrl || '待填写'}}</view>
+  </view>
+</view>
+

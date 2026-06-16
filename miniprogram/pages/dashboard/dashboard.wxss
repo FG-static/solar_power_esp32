@@ -1,0 +1,53 @@
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 24rpx;
+}
+
+.metric {
+  background: #ffffff;
+  border: 1rpx solid #e4e7ec;
+  border-radius: 8rpx;
+  box-sizing: border-box;
+  width: calc(50% - 8rpx);
+  padding: 24rpx;
+}
+
+.metric-label {
+  color: #667085;
+  font-size: 24rpx;
+}
+
+.metric-value {
+  font-size: 42rpx;
+  font-weight: 700;
+  margin-top: 12rpx;
+}
+
+.metric-unit {
+  color: #667085;
+  font-size: 22rpx;
+  margin-left: 6rpx;
+}
+
+.raw {
+  background: #ffffff;
+  border: 1rpx solid #e4e7ec;
+  border-radius: 8rpx;
+  margin-top: 20rpx;
+  padding: 24rpx;
+}
+
+.raw-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.raw-text {
+  color: #344054;
+  font-size: 24rpx;
+  margin-bottom: 12rpx;
+  word-break: break-all;
+}

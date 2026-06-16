@@ -1,0 +1,32 @@
+.empty,
+.record {
+  background: #ffffff;
+  border: 1rpx solid #e4e7ec;
+  border-radius: 8rpx;
+  padding: 24rpx;
+  margin-top: 16rpx;
+}
+
+.empty {
+  color: #667085;
+  text-align: center;
+}
+
+.record-time {
+  font-size: 24rpx;
+  color: #667085;
+}
+
+.record-values {
+  color: #101828;
+  font-size: 26rpx;
+  margin-top: 8rpx;
+}
+
+.record-raw {
+  color: #667085;
+  font-size: 22rpx;
+  margin-top: 8rpx;
+  word-break: break-all;
+}
+

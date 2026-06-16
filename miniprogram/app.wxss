@@ -1,0 +1,21 @@
+page {
+  background: #f6f8fa;
+  color: #101828;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.page {
+  padding: 24rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin: 16rpx 0 20rpx;
+}
+
+.muted {
+  color: #667085;
+  font-size: 24rpx;
+}
+

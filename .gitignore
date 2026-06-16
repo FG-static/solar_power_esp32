@@ -1,0 +1,11 @@
+.pio/
+.vscode/
+node_modules/
+dist/
+miniprogram/miniprogram_npm/
+miniprogram/project.private.config.json
+project.private.config.json
+firmware/build/
+firmware/*.bin
+firmware/monitor_stdout.txt
+firmware/monitor_stderr.txt

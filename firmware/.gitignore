@@ -1,0 +1,6 @@
+.pio
+build/
+*.bin
+monitor_stdout.txt
+monitor_stderr.txt
+.vscode/

@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="section-title">历史数据</view>
+
+  <view wx:if="{{records.length === 0}}" class="empty">暂无历史数据</view>
+
+  <view wx:for="{{records}}" wx:key="_id" class="record">
+    <view class="record-time">{{item.timestamp || '--'}}</view>
+    <view class="record-values">
+      电压 {{item.voltage || '--'}} V · 电流 {{item.current || '--'}} A · 功率 {{item.power || '--'}} W
+    </view>
+    <view class="record-raw">{{item.raw || ''}}</view>
+  </view>
+</view>
+
